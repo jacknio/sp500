@@ -1,0 +1,1 @@
+=FDS($F$1,"FMA_EPS(NTMA,"&TEXT(A2,"mm/dd/yyyy")&",'PORTAGG','MEANR')")
