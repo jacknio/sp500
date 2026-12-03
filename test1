@@ -1,1 +1,2 @@
-=FDS($F$1,"FMA_EPS(NTMA,"&TEXT(A2,"mm/dd/yyyy")&",'PORTAGG','MEANR')")
+=IFERROR(B2/XLOOKUP(EDATE(A2,-12),$A:$A,$B:$B,,-1)-1,"")
+=IFERROR(C2/XLOOKUP(EDATE(A2,-12),$A:$A,$C:$C,,-1)-1,"")
