@@ -1,5 +1,0 @@
-Two potential offsets to the revenue headwind from anti-distillation:
-
-**1. Higher distillation costs do not necessarily mean lower distillation spending.** Recent safeguards primarily restrict access to full chain-of-thought reasoning — analogous to a teacher giving students the answer without showing the entire solution. This makes distillation harder, but not impossible. As long as AI funding momentum and elevated valuations persist, particularly among Chinese AI labs, the economic incentive to distill frontier models remains strong. If distilling a model previously cost $100 and now costs $1,000, well-funded competitors may still be willing to pay.
-
-**2. Revenue loss does not necessarily translate into earnings loss.** While API-based distillation generates usage-based revenue, distillation through fixed-fee subscription accounts may generate inference costs that exceed subscription fees. Blocking these potentially loss-making accounts could actually improve margins and free up compute capacity for more profitable workloads.
