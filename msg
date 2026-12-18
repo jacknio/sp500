@@ -1,5 +1,6 @@
-I think Skydive could be a meaningful breakthrough in AI adoption. Intelligence is not the only bottleneck for AI — latency is another.
-
-Similar to how faster internet enabled entirely new applications, faster AI could unlock new use cases in real-time collaboration, enterprise automation, and potentially robotics.
-
-More importantly, AI usage could shift from occasional interactions to continuous engagement, where AI sees, listens, and acts throughout the workday. This could expand both the addressable market for AI and overall inference demand, even without a major improvement in model intelligence.
+https://www.bankofengland.co.uk/-/media/boe/files/events/2024/may/a-b-galvao-slides.pdf
+https://www.bancaditalia.it/pubblicazioni/qef/2025-0959/QEF_959.pdf
+http://www.aeaweb.org/conference/2011/retrieve.php?pdfid=650
+https://www.federalreserve.gov/econresdata/ifdp/2013/files/ifdp1093r.pdf
+https://www.rba.gov.au/publications/bulletin/2010/sep/pdf/bu-0910-5.pdf
+http://www.tandfonline.com/doi/abs/10.1080/14697680701446195
