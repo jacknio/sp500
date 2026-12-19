@@ -1,6 +1,12 @@
-https://www.bankofengland.co.uk/-/media/boe/files/events/2024/may/a-b-galvao-slides.pdf
-https://www.bancaditalia.it/pubblicazioni/qef/2025-0959/QEF_959.pdf
-http://www.aeaweb.org/conference/2011/retrieve.php?pdfid=650
-https://www.federalreserve.gov/econresdata/ifdp/2013/files/ifdp1093r.pdf
-https://www.rba.gov.au/publications/bulletin/2010/sep/pdf/bu-0910-5.pdf
-http://www.tandfonline.com/doi/abs/10.1080/14697680701446195
+https://www.conference-board.org/data/bci/index.cfm?id=2154
+LEI methodology: [link]
+
+Strictly following its steps, we would compute each indicator's month-over-month change and apply vol-adjusted weights directly to those changes.
+
+The current Excel and HTML instead compute a z-score first, then apply vol-adjusted weights to the z-scores.
+
+Which one should we use?
+
+The LEI also applies a trend adjustment, so that its long-run average growth matches the Coincident Index, and then cumulates into an index level. We don't do either step today. Should I add them?
+
+Thanks,
